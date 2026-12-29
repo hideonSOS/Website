@@ -36,6 +36,12 @@ select {
     list-style: none;
 }
 
+/* 部品交換（号機ページと同じ黄色） */
+.post .parts {
+    color: #facc15;
+    font-weight: 700;
+}
+
 /* 区切り線 */
 hr, p {
     color: #aaa;

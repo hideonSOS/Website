@@ -368,6 +368,7 @@ MOTOR_PARTS_CHOICES = [
     "ピストン×１", "ピストン×２",
     "クランクシャフト", "シリンダーケース", "キャブレター",
     "ギヤケース", "キャリアボデー", "プロペラ交換",
+    "電気一式",
 ]
 
 # Excelヘッダー（列順）と各列の説明。取込・テンプレDLの両方で共有する。
@@ -697,7 +698,7 @@ class MotorPartsExcelUpload(TemplateView):
 
     POST /website/motor_parts_upload/
     - 「コメント」列が含まれるファイルは拒否（コメント取込への誤投入を防ぐ）
-    - 部品交換は必須・部品リスト（入力フォームと同じ12種）と完全一致
+    - 部品交換は必須・部品リスト（入力フォームと同じ13種）と完全一致
     - content は常に空で保存（コメントには一切影響しない）
     """
     template_name = "website/motor_comments_upload.html"

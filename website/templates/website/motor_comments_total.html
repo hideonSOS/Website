@@ -21,7 +21,8 @@
     <div class="post" data-title="{{ list.title }}">
         <p>投稿者 {{ list.author }}</p>
         <li>{{ list.machine_no }} 号機 ～ {{ list.racer }} : （{{ list.title }}）{{ list.scheduled_at }}</li>
-        <li>{{ list.content }}</li>
+        {% if list.parts_exchange %}<li class="parts">部品交換: {{ list.parts_exchange }}</li>{% endif %}
+        {% if list.content %}<li>{{ list.content }}</li>{% endif %}
         
     </div>
         {% empty %}
