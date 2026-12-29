@@ -56,3 +56,26 @@ a {
 a:hover {
     text-decoration: underline;
 }
+
+/* PDF印刷ボタン */
+.print-btn {
+    background: #0f172a;
+    color: #93c5fd;
+    border: 1px solid #3b82f6;
+    border-radius: 8px;
+    padding: 6px 8px;
+    width: 120px;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+/* 印刷 / PDF保存（白地に黒文字。開催の絞り込み結果を出力） */
+@media print {
+    @page { margin: 12mm; }
+    header, footer, .filter-bar { display: none !important; }
+    body, .post { background: #fff !important; }
+    body, #postList * { color: #000 !important; }
+    #postList { padding: 0; margin: 0; }
+    .post { border-color: #999; padding: 4px 10px; margin-bottom: 6px; break-inside: avoid; }
+    .post p { margin: 0 0 2px; }
+}

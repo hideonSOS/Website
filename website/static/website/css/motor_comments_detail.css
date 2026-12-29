@@ -221,3 +221,27 @@ h1 {
   padding: 8px 10px;
   margin-bottom: 12px;
 }
+
+/* PDF印刷ボタン */
+.print-btn {
+    background: #0f172a;
+    color: #93c5fd;
+    border: 1px solid #3b82f6;
+    border-radius: 8px;
+    padding: 6px 8px;
+    width: 120px;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+/* ---------- 印刷 / PDF保存（白地に黒文字。画面の絞り込み結果を出力） ---------- */
+@media print {
+  @page { margin: 12mm; }
+  header, footer, .filter-bar, .date-warn { display: none !important; }
+  body, .post-card { background: #fff !important; }
+  .detail-container { padding: 0; }
+  .detail-container h1 { margin: 0 0 8px; font-size: 14px; }
+  .detail-container h1, .detail-container h1 *, .post-card * { color: #000 !important; }
+  .post-list { gap: 6px; }
+  .post-card { border-color: #999; padding: 6px 10px; break-inside: avoid; }
+}

@@ -1,5 +1,6 @@
 {% extends 'website/base.html' %}
 {% load static %}
+{% block title %}{{ machine_no }}号機 モーター情報{% endblock %}
 {% block extra_css %}
   <link rel="stylesheet" href="{% static 'website/css/motor_comments_detail.css' %}?v={% now 'U' %}">
 {% endblock %}
@@ -22,6 +23,7 @@
       <!-- 押したときだけ投稿者・開催を各カードに表示する（既定は非表示） -->
       <button type="button" id="btnMeta" class="toggle-btn">投稿者・開催</button>
     </div>
+    <button type="button" class="print-btn" onclick="window.print()">PDF印刷</button>
   </div>
 
   <div id="output">読み込み中…</div>

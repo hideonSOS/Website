@@ -1,5 +1,6 @@
 {% extends 'website/base.html' %}
 {% load static %}
+{% block title %}モーター情報一覧{% endblock %}
 {% block extra_css %}
     <link rel="stylesheet" href="{% static 'website/css/motor_comments_total.css' %}?v={% now 'U' %}">
 {% endblock %}
@@ -14,6 +15,7 @@
       <option value="{{ t.title }}">{{ t.title }}</option>
       {% endfor %}
       </select>
+      <button type="button" class="print-btn" onclick="window.print()">PDF印刷</button>
     </div>
 
     <ul id="postList">
